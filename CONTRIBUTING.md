@@ -18,6 +18,10 @@ Thank you for your interest in contributing to ShieldedPay Backend! We welcome c
 - Mark crypto placeholders clearly with `// TODO: Production — use real ZK circuit` — the current crypto module uses simulated (SHA256-based) commitments, not a real ZK-SNARK circuit, and PRs should not blur that distinction
 - **Update documentation** (README's API Endpoints / Database tables) when adding or changing routes or schema
 
+## Dependency Audit
+
+Run `npm run audit` before opening a PR that adds or upgrades a dependency. It runs `npm audit --audit-level=high` and fails when any dependency has a high or critical advisory. Fix a finding by upgrading the package (`npm install <package>@<fixed version>`) rather than ignoring it, and mention the advisory in the PR.
+
 ## Code Style
 
 - TypeScript strict mode — no implicit `any`
