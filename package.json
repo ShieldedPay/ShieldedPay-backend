@@ -8,17 +8,18 @@
     "start": "next start",
     "lint": "eslint .",
     "test": "vitest run",
+    "audit": "npm audit --audit-level=high",
     "db:migrate": "psql \"$DATABASE_URL\" -f scripts/001-create-tables.sql",
     "db:seed": "psql \"$DATABASE_URL\" -f scripts/002-seed-demo-data.sql"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.0.2",
     "clsx": "^2.1.1",
-    "next": "^16.3.6",
+    "next": "^16.5.1",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "tailwind-merge": "^3.6.0",
-    "zod": "^3.24.2"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^24.19.4",
